@@ -1,0 +1,252 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, sans-serif;
+  background: #090d1f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #090d1f;
+}
+
+.experience {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  min-height: 560px;
+  overflow: hidden;
+  background: #090d1f;
+}
+
+#scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.topbar {
+  position: absolute;
+  z-index: 4;
+  top: 28px;
+  left: 38px;
+  right: 38px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  pointer-events: none;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 2px solid rgba(255, 255, 255, 0.85);
+  border-radius: 50%;
+  font-family: Fredoka, sans-serif;
+  font-size: 18px;
+  letter-spacing: 0;
+}
+
+.chapter {
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  padding: 10px 14px;
+  background: rgba(7, 10, 30, 0.28);
+  backdrop-filter: blur(8px);
+}
+
+.story-card {
+  position: absolute;
+  z-index: 4;
+  left: 38px;
+  bottom: 115px;
+  width: min(500px, calc(100vw - 76px));
+  color: white;
+  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.72);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.story-card.change {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.eyebrow {
+  margin: 0 0 9px;
+  color: #ffda6a;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+}
+
+.story-card h1 {
+  margin: 0 0 12px;
+  max-width: 460px;
+  font-family: Fredoka, Inter, sans-serif;
+  font-size: clamp(38px, 5vw, 68px);
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+}
+
+.story-card > p:last-child {
+  max-width: 420px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: clamp(14px, 1.4vw, 17px);
+  line-height: 1.5;
+}
+
+.controls {
+  position: absolute;
+  z-index: 5;
+  left: 38px;
+  right: 38px;
+  bottom: 34px;
+  display: grid;
+  grid-template-columns: 44px 1fr 105px;
+  gap: 14px;
+  align-items: center;
+  color: white;
+}
+
+.play,
+.sound {
+  border: 0;
+  color: white;
+  cursor: pointer;
+}
+
+.play {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: white;
+  color: #151934;
+  font-size: 15px;
+  font-weight: 800;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+.sound {
+  position: absolute;
+  z-index: 5;
+  right: 38px;
+  bottom: 92px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 50%;
+  background: rgba(10, 12, 35, 0.48);
+  backdrop-filter: blur(8px);
+  font-size: 18px;
+}
+
+.sound.off {
+  opacity: 0.45;
+  text-decoration: line-through;
+}
+
+.timeline {
+  position: relative;
+  height: 18px;
+  cursor: pointer;
+}
+
+.timeline::before,
+.timeline-progress {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 0;
+  height: 3px;
+  border-radius: 99px;
+}
+
+.timeline::before {
+  right: 0;
+  background: rgba(255, 255, 255, 0.24);
+}
+
+.timeline-progress {
+  width: 0%;
+  background: #ffd867;
+  box-shadow: 0 0 12px rgba(255, 216, 103, 0.45);
+}
+
+.timeline-thumb {
+  position: absolute;
+  top: 3px;
+  left: 0%;
+  width: 13px;
+  height: 13px;
+  border: 2px solid #ffe99a;
+  border-radius: 50%;
+  background: #ffd867;
+  transform: translateX(-50%);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.time {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 700px) {
+  .topbar {
+    top: 18px;
+    left: 20px;
+    right: 20px;
+  }
+
+  .brand > span:last-child {
+    display: none;
+  }
+
+  .story-card {
+    left: 20px;
+    bottom: 110px;
+    width: calc(100vw - 40px);
+  }
+
+  .story-card h1 {
+    font-size: 40px;
+  }
+
+  .controls {
+    left: 20px;
+    right: 20px;
+    bottom: 24px;
+    grid-template-columns: 44px 1fr 78px;
+  }
+
+  .sound {
+    right: 20px;
+    bottom: 82px;
+  }
+
+  .time {
+    font-size: 11px;
+  }
+}

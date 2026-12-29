@@ -1,0 +1,24 @@
+{
+  "name": "what-if-sun",
+  "version": "1.0.0",
+  "description": "A 60-second, browser-based 3D blockworld animation about what happens if the sun disappears.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/feiyazhamad-cmd/what-if-sun.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/feiyazhamad-cmd/what-if-sun/issues"
+  },
+  "homepage": "https://github.com/feiyazhamad-cmd/what-if-sun#readme",
+  "dependencies": {
+    "three": "^0.160.0"
+  }
+}

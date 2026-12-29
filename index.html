@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090d1f" />
+    <title>What If the Sun Disappeared?</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="experience">
+      <canvas id="scene" aria-label="3D animated story"></canvas>
+
+      <div class="topbar">
+        <div class="brand">
+          <span class="brand-mark">W</span>
+          <span>BLOCKWORLD STORIES</span>
+        </div>
+        <div class="chapter" id="chapter">CHAPTER 1 OF 8</div>
+      </div>
+
+      <section class="story-card" aria-live="polite">
+        <p class="eyebrow" id="eyebrow">THE LAST MORNING</p>
+        <h1 id="title">What if the sun disappeared?</h1>
+        <p id="caption">One normal morning suddenly became the darkest day in Blockworld.</p>
+      </section>
+
+      <button class="sound" id="sound" type="button" aria-label="Toggle sound">♪</button>
+
+      <div class="controls">
+        <button class="play" id="play" type="button" aria-label="Pause animation">
+          <span id="playIcon">Ⅱ</span>
+        </button>
+        <div class="timeline" id="timeline" role="slider" aria-label="Story timeline" aria-valuemin="0" aria-valuemax="60" aria-valuenow="0" tabindex="0">
+          <div class="timeline-progress" id="progress"></div>
+          <div class="timeline-thumb" id="thumb"></div>
+        </div>
+        <span class="time" id="time">0:00 / 1:00</span>
+      </div>
+    </main>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
